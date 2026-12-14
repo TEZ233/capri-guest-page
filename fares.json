@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T06:07",
+  "updated": "2026-12-14T12:10",
   "destinations": {
     "NAP": {
       "status": "fresh",
       "origin": "ORD",
       "price": 717.0,
       "depart": "2027-09-22",
-      "found_at": "2026-12-14T06:07",
+      "found_at": "2026-12-14T12:10",
       "search_url": "https://www.google.com/travel/flights?q=Flights%20to%20NAP%20from%20FSD%20on%202027-09-15%20through%202027-09-25",
       "exact": {
         "price": 1011.0,
@@ -18,9 +18,9 @@
     "FCO": {
       "status": "fresh",
       "origin": "ORD",
-      "price": 651.0,
-      "depart": "2027-04-21",
-      "found_at": "2026-12-14T06:07",
+      "price": 624.0,
+      "depart": "2027-04-09",
+      "found_at": "2026-12-14T12:10",
       "search_url": "https://www.google.com/travel/flights?q=Flights%20to%20FCO%20from%20FSD%20on%202027-09-15%20through%202027-09-25",
       "exact": {
         "price": 1050.0,
